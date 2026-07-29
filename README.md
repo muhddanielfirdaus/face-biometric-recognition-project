@@ -35,8 +35,8 @@ The dataset contains:
 
 Install the required libraries:
 
-
 pip install -r requirements.txt
+
 Run the Python file:
 
 python analysis.py
